@@ -12,7 +12,7 @@ Recipes are grouped by their **total time** – including baking, cooking, resti
 
 | Category | Total time | Count |
 |---|---|---|
-| [Quick](#quick) | up to 30 min | 21 |
+| [Quick](#quick) | up to 30 min | 22 |
 | [Medium](#medium) | up to 1 h | 26 |
 | [Long](#long) | over 1 h | 22 |
 
@@ -39,6 +39,7 @@ Recipes are grouped by their **total time** – including baking, cooking, resti
 | [Guacamole](Guacamole.md) | 30 min |
 | [Original Carbonara](Carbonara-Original.md) | 30 min |
 | [Ramen](Ramen.md) | 30 min |
+| [Red Cabbage with Apple](Rotkohl-Apfel.md) | approx. 30 min |
 | [Tortellini Salad](Tortellini-Salat.md) | 30 min preparation time |
 | [Waffle Batter](Waffelteig.md) | 30 min preparation time |
 
