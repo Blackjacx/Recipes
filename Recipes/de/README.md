@@ -12,7 +12,7 @@ Eingeteilt wird nach der **Gesamtzeit** – also inklusive Back-, Koch-, Ruhe-, 
 
 | Kategorie | Gesamtzeit | Anzahl |
 |---|---|---|
-| [Schnell](#schnell) | bis 30 Min. | 21 |
+| [Schnell](#schnell) | bis 30 Min. | 22 |
 | [Mittel](#mittel) | bis 1 Std. | 26 |
 | [Lang](#lang) | über 1 Std. | 22 |
 
@@ -35,6 +35,7 @@ Eingeteilt wird nach der **Gesamtzeit** – also inklusive Back-, Koch-, Ruhe-, 
 | [Sambal Matah](Sambal-Matah.md) | 15 Min. |
 | [Türkische Pasta (Yalanche Mante)](T%C3%BCrkische-Pasta.md) | 15 Min. |
 | [Maultaschen Chinese Style (Sichuan Chili Oil)](Maultaschen-Chinese.md) | 20 Min. |
+| [Apfel-Rotkohl](Rotkohl-Apfel.md) | ca. 30 Min. |
 | [Carbonara Original](Carbonara-Original.md) | 30 Min. |
 | [Guacamole](Guacamole.md) | 30 Min. |
 | [Hähnchen-Sandwich](H%C3%A4hnchen-Sandwich.md) | 30 Min. |

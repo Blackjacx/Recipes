@@ -12,7 +12,7 @@ Le classement se fait selon la **durée totale**, cuisson, repos, trempage et in
 
 | Catégorie | Durée totale | Nombre |
 |---|---|---|
-| [Rapide](#rapide) | jusqu'à 30 min | 21 |
+| [Rapide](#rapide) | jusqu'à 30 min | 22 |
 | [Moyen](#moyen) | jusqu'à 1 h | 26 |
 | [Long](#long) | plus d'1 h | 22 |
 
@@ -36,6 +36,7 @@ Le classement se fait selon la **durée totale**, cuisson, repos, trempage et in
 | [Sauce pimentée](Chilisauce.md) | env. 15 min |
 | [Maultaschen à la chinoise (huile pimentée du Sichuan)](Maultaschen-Chinese.md) | 20 min |
 | [Carbonara originale](Carbonara-Original.md) | 30 min |
+| [Chou rouge aux pommes](Rotkohl-Apfel.md) | env. 30 min |
 | [Guacamole](Guacamole.md) | 30 min |
 | [Pâte à gaufres](Waffelteig.md) | 30 min de préparation |
 | [Ramen](Ramen.md) | 30 min |
